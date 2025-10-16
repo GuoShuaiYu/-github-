@@ -11,12 +11,12 @@
 
 #### 安装教程
 
-1.  ![image-20251016221028914](/Users/guosy/Projects/VSCodeProject/edge-redirector-fixed/image/image-20251016221028914.png)
+1.  ![image-20251016221028914](./image/image-20251016221028914.png)
 2.  Chrome内核浏览器均可用
 
 #### 使用说明
 
-1.  ![PixPin_2025-10-16_16-51-25](/Users/guosy/Projects/VSCodeProject/edge-redirector-fixed/image/PixPin_2025-10-16_16-51-25.gif)
+1.  ![PixPin_2025-10-16_16-51-25](./image/PixPin_2025-10-16_16-51-25.gif)
 
 #### 参与贡献
 
