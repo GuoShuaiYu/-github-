@@ -1,7 +1,9 @@
 # 跳转github镜像
 
 #### 介绍
-当没有魔法想快速访问github镜像时，可安装使用此Chrome插件
+当没有魔法想快速访问github镜像时，可安装使用此Chrome插件。
+
+当电脑是麒麟系统信创电脑难以安装魔法，当只想访问github镜像，不想每次手动替换浏览器位置，可安装此插件使用。
 
 #### 软件架构
 软件架构说明
@@ -9,15 +11,12 @@
 
 #### 安装教程
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+1.  ![image-20251016221028914](/Users/guosy/Projects/VSCodeProject/edge-redirector-fixed/image/image-20251016221028914.png)
+2.  Chrome内核浏览器均可用
 
 #### 使用说明
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+1.  ![PixPin_2025-10-16_16-51-25](/Users/guosy/Projects/VSCodeProject/edge-redirector-fixed/image/PixPin_2025-10-16_16-51-25.gif)
 
 #### 参与贡献
 
